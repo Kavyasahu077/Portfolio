@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kavya Sahu — AI/ML Portfolio</title>
+  <meta name="description"
+    content="Kavya Sahu — computer science student exploring applied machine learning, generative AI and intelligent applications.">
+  <link rel="icon" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Instrument+Sans:wght@400;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="mast">
+    <a class="name" href="#top">Kavya Sahu</a>
+    <nav aria-label="Main"><a href="#work">Selected work</a><a href="#notes">Interests</a><a
+        href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  </header>
+  <main id="top">
+    <section class="grid intro">
+      <aside>
+        <figure class="portrait">
+          <img src="assets/kavya-portrait.webp" alt="Kavya Sahu working at a computer in a laboratory">
+        </figure>
+        <p>B.Tech CSE (AI/ML)<br>UTD-CSVTU<br>Expected 2028</p>
+        <p>Python · Machine Learning · Generative AI</p>
+        <p class="mark">Seeking a 6 month AI/ML or research internship</p>
+      </aside>
+      <div>
+        <h1>Hi, I'm Kavya.<br>Machine learning<br>&amp; generative AI,<br><em>in practice.</em></h1>
+        <p class="lede">I'm a computer science student interested in machine learning, generative AI and turning
+          interesting ideas into useful tools. I enjoy projects where there's a real problem to understand — not just a
+          model to call.</p>
+      </div>
+    </section>
+    <section id="work">
+      <h2>Selected work</h2>
+      <p class="ref">A few projects and problems I've spent time with. Each one has taught me something.</p>
+      <article class="study risk">
+        <header>
+          <p class="ref">Project / Tata Steel · Industrial risk analysis</p>
+          <h3>Making sense of uncertainty.</h3>
+        </header>
+        <div class="cols">
+          <dl>
+            <dt>Context</dt>
+            <dd>An industrial risk analysis framework developed during my Tata Steel internship, focused on comparing
+              equipment risks under changing operating conditions.</dd>
+            <dt>Approach</dt>
+            <dd>The project brought together Monte Carlo simulation, Bayesian Networks and multi-criteria
+              decision-making to compare equipment risks across operating scenarios.</dd>
+            <dt>Methods</dt>
+            <dd>Bayesian Networks, Monte Carlo Simulation, AHP, VIKOR, TOPSIS, PROMETHEE II, SMAA-2</dd>
+            <dt>Stack</dt>
+            <dd>Python, NumPy, Pandas, pgmpy, Matplotlib, Seaborn</dd>
+          </dl>
+          <figure>
+            <ol class="flow">
+              <li>Operating conditions<small>Inputs and risk factors</small></li>
+              <li>Bayesian Networks<small>Model relationships between variables</small></li>
+              <li>Monte Carlo simulation<small>Explore uncertainty across 1,000 runs</small></li>
+              <li>Decision analysis<small>Compare multiple ranking methods</small></li>
+              <li>Risk prioritisation</li>
+            </ol>
+            <figcaption>Project workflow — from uncertain inputs to comparative risk rankings.</figcaption>
+          </figure>
+        </div>
+        <figure class="rank">
+          <table>
+            <caption>Three operating scenarios considered in the analysis</caption>
+            <thead>
+              <tr>
+                <th scope="col">Scenario</th>
+                <th scope="col">Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Nominal</th>
+                <td>Baseline operating conditions</td>
+              </tr>
+              <tr>
+                <th scope="row">Abnormal vibration</th>
+                <td>Explore vibration-related risk changes</td>
+              </tr>
+              <tr>
+                <th scope="row">High temperature + maintenance</th>
+                <td>Explore combined operating and maintenance conditions</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>The part I found most interesting was seeing how rankings shift when assumptions and operating conditions
+            change.</p>
+        </figure>
+        <a href="https://github.com/Kavyasahu077/Revised-Monte-Carlo-VIKOR" target="_blank" rel="noreferrer">Explore the
+          project on GitHub ↗</a>
+      </article>
+      <article class="study tutor">
+        <header>
+          <p class="ref">HackIndia AI Agents Hackathon 2026 · Adaptation track</p>
+          <h3>A more helpful way to learn.</h3>
+          <p class="lede">STEM TutorPilot is an AI-assisted learning project built around specialised agents for
+            teaching, quiz generation and evaluation. We used retrieval-augmented context to make the learning
+            experience more relevant.</p>
+        </header>
+        <figure>
+          <div class="arch">
+            <div>Student or teacher</div>
+            <div>Streamlit interface</div>
+            <div>FastAPI backend</div>
+            <div class="agents"><b>Specialised AI agents</b><span>Teaching assistance</span><span>Quiz
+                generation</span><span>Evaluation</span></div>
+            <div class="store">ChromaDB<small>retrieval-augmented study context</small></div>
+            <div class="store">SQLite<small>learner data</small></div>
+          </div>
+          <figcaption>Conceptual architecture of the learning assistant.</figcaption>
+        </figure>
+        <p>Built with teammates as part of HackIndia AI Agents Hackathon 2026. The project combines a multilingual STEM
+          dataset with retrieval-augmented generation.</p>
+        <p class="stack">Python, Gemini 2.5 Flash, RAG, ChromaDB, FastAPI, Streamlit, SQLite</p>
+        <a href="https://github.com/Kavyasahu077" target="_blank" rel="noreferrer">Browse my GitHub ↗</a>
+      </article>
+      <article class="study mail">
+        <header>
+          <p class="ref">Personal project · LLM application</p>
+          <h3>Cold Email Generator</h3>
+          <p class="lede">A tool to turn job details supplied by the user into tailored outreach emails, with a Gmail
+            sending workflow.</p>
+        </header>
+        <ol class="steps">
+          <li><b>Input</b>The user provides job information.</li>
+          <li><b>Retrieve</b>Relevant context is fetched from ChromaDB.</li>
+          <li><b>Generate</b>Llama 3.1 on Groq, via LangChain, drafts the email.</li>
+          <li><b>Send</b>The Gmail API handles the sending workflow.</li>
+        </ol>
+        <p class="stack">Python, Groq, Llama 3.1, LangChain, ChromaDB, Streamlit, Pandas, Gmail API</p>
+      </article>
+      <article class="study resume">
+        <header>
+          <p class="ref">Personal project · NLP</p>
+          <h3>AI Resume Analyzer</h3>
+        </header>
+        <p class="lede">A prototype exploring resume information extraction and matching candidate profiles against job
+          requirements.</p>
+        <div class="match"><span>Resume</span><em>compared with</em><span>Job description</span></div>
+        <p class="stack">Python, spaCy, NLP, LLM API, Streamlit</p>
+      </article>
+      <p class="ref">I'm gradually adding better documentation, screenshots and demos as I revisit each project.</p>
+    </section>
+    <section id="notes" class="grid">
+      <h2>What I'm exploring</h2>
+      <div>
+        <blockquote>Interested in the details, not just the buzzwords.</blockquote>
+        <p class="lede">I'm keen to strengthen the fundamentals while learning how intelligent systems behave outside a
+          tutorial.</p>
+        <ul class="notes">
+          <li>Applied machine learning</li>
+          <li>Large language models</li>
+          <li>Retrieval-augmented generation</li>
+          <li>Agentic AI systems</li>
+          <li>AI application development</li>
+          <li>Intelligent automation</li>
+        </ul>
+      </div>
+    </section>
+    <section id="experience" class="grid">
+      <h2>Experience & community</h2>
+      <div>
+        <div class="entry"><time>Project / internship</time>
+          <div>
+            <h3>Tata Steel</h3>
+            <p>Industrial risk analysis using simulation, Bayesian Networks and decision-analysis methods.</p>
+          </div>
+        </div>
+        <div class="entry"><time>Apr 2025 — present</time>
+          <div>
+            <h3>Programmers' Paradise Technical Society</h3>
+            <p>PR & Outreach Secretary — supporting communication, outreach and student community activities.</p>
+          </div>
+        </div>
+        <div class="entry"><time>2024 — 2025</time>
+          <div>
+            <h3>Nextronix Robotics Club</h3>
+            <p>Vice President, PR & Outreach — contributing to club outreach and coordination.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="grid">
+      <h2>A little about me</h2>
+      <div>
+        <p class="lede">I'm currently in my third year of B.Tech CSE (AI/ML) at UTD-CSVTU, Chhattisgarh.</p>
+        <p>I've been spending time with Python, machine learning concepts and generative AI. My recent work has included
+          risk modelling, retrieval-augmented applications and LLM-based automation. I enjoy problem-solving,
+          experimentation and building useful applications.</p>
+        <p>I've also been involved in student communities and outreach, which has taught me a lot about working with
+          people and getting things organised.</p>
+        <h3 class="sub">Things I've worked with</h3>
+        <dl>
+          <dt>Programming & data</dt>
+          <dd>Python · SQL · NumPy · Pandas · Matplotlib</dd>
+          <dt>AI & machine learning</dt>
+          <dd>Machine learning fundamentals · Bayesian Networks · PyTorch · NLP</dd>
+          <dt>Generative AI</dt>
+          <dd>LLMs · RAG · LangChain · AI agents · Gemini · Groq</dd>
+          <dt>Application tools</dt>
+          <dd>Streamlit · FastAPI · ChromaDB · SQLite · GitHub</dd>
+        </dl>
+        <p class="ref">A working list, not a claim of expertise in every tool. I'm still learning and filling in the
+          gaps.</p>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <p class="close">Have something interesting in mind?</p>
+    <p>I'm looking for a six-month AI/ML, GenAI or research internship. If you think there could be a fit, I'd love to
+      hear from you.</p>
+    <p><a href="mailto:kavyasahu.ai@gmail.com">kavyasahu.ai@gmail.com</a><a
+        href="https://www.linkedin.com/in/kavya-sahu-1873a2327/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a
+        href="https://github.com/Kavyasahu077" target="_blank" rel="noreferrer">GitHub ↗</a></p>
+    <p class="ref">© 2026 Kavya Sahu</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
